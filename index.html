@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventos de JS - Interacción con el usuario</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <script src="app.js" defer></script>
+  <style>
+    /* Estilos para el área interactiva */
+    #interactive-area {
+      width: 100%;
+      height: 150px;
+      background-color: var(--pico-neutral-200);
+      border: 2px dashed var(--pico-primary);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 1rem 0;
+      text-align: center;
+      transition: background-color 0.1s ease-out;
+      /* Transición suave para mousemove */
+    }
+
+    .status-message {
+      margin-top: 0.5rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Eventos de JS - Interacción con el usuario</h1>
+  <button onclick="saludar()">Recibe un saludo</button>
+  <button onclick="alert('Hola mundo')">Recibe un alert</button>
+
+  <section>
+    <h2>Eventos de Clic</h2>
+    <button id="my-event-button">Haz Clic Aquí</button>
+    <p>Conteo de clics: <span id="click-count">10</span></p>
+  </section>
+
+  <section>
+    <h2>Eventos del Ratón (Mouse Events)</h2>
+    <div id="interactive-area">
+      Mueve el ratón, haz clic, doble clic o clic derecho aquí.
+    </div>
+    <p id="mouse-position">Posición: --</p>
+    <p id="click-status" class="status-message"></p>
+    <p id="double-click-status" class="status-message"></p>
+  </section>
+</body>
+
+</html>
